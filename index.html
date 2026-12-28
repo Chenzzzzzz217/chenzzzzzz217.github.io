@@ -6,72 +6,78 @@
     <title>Zhizhou Chen</title>
     <meta
       name="description"
-      content="Personal homepage of Zhizhou Chen, M.S. student at Nanjing University working on generative vision, image editing, UHD restoration, and digital human generation."
+      content="Zhizhou Chen works on image restoration and multimodal generative AI, with a focus on image and video generation and editing."
     />
-    <link rel="stylesheet" href="styles.css?v=f701db852013" />
+    <link rel="icon" type="image/svg+xml" href="assets/mark.svg" />
+    <script>
+      try {
+        const theme = localStorage.getItem("theme");
+        if (theme === "dark" || theme === "light") document.documentElement.dataset.theme = theme;
+      } catch {}
+    </script>
+    <script defer src="site.js?v=743672197fea"></script>
+    <link rel="stylesheet" href="styles.css?v=35dc9e9eb05b" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <nav class="top-nav" aria-label="Section navigation">
       <div class="nav-inner">
-        <a class="nav-brand" href="#about">Zhizhou Chen</a>
+        <a class="nav-brand" href="#about"><img src="assets/mark.svg" width="35" height="35" alt="" />Zhizhou Chen</a>
         <div class="nav-links">
           <a href="#about">About</a>
-          <a href="#research">Research</a>
           <a href="#news">News</a>
           <a href="#open-source">Projects</a>
           <a href="#publications">Publications</a>
           <a href="#internships">Experience</a>
         </div>
+        <button class="theme-toggle" type="button" aria-label="Dark mode" hidden>
+          <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.1A9 9 0 0 1 9.9 3.4a9 9 0 1 0 10.7 10.7Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+        </button>
       </div>
     </nav>
 
-    <main class="page" id="main">
+    <main id="main">
       <section class="profile" id="about" aria-labelledby="name">
-        <div class="profile-text">
-          <h1 id="name">Zhizhou Chen <span lang="zh-CN">&#38472;&#33267;&#21608;</span></h1>
-          <p class="role">M.S. Student &middot; Nanjing University</p>
-        <p>
-          I am a <strong>M.S. student in Computer Science and Technology</strong> at
-          <strong>Nanjing University</strong>, advised by
-          <strong><a href="https://tyshiwo.github.io/">Assoc. Prof. Ying Tai</a></strong>. Before that, I received my
-          B.Eng. degree in <strong>Artificial Intelligence</strong> from the School
-          of Informatics, <strong>Xiamen University</strong>, where I ranked
-          <strong>3/91</strong> with a <strong>GPA of 3.73/4.00</strong>.
-        </p>
-          <nav class="links" aria-label="Profile links">
-            <a href="https://scholar.google.com/citations?user=z4mwZLwAAAAJ&amp;hl=zh-CN">Google Scholar</a>
-            <a href="https://github.com/Chenzzzzzz217">GitHub</a>
-            <a href="mailto:2536932712@qq.com">Email</a>
-          </nav>
+        <div class="profile-inner">
+          <div class="profile-text">
+            <h1 id="name">Zhizhou Chen <span lang="zh-CN">&#38472;&#33267;&#21608;</span></h1>
+            <p class="role">Computer Vision <span>&middot;</span> <span>Multimodal Generative AI</span></p>
+            <p id="research">
+              My research focuses on <strong>multimodal generative AI</strong> and <strong>low-level vision</strong>.
+              I work on systems for generating and editing images and videos, from data engineering
+              and model development to production deployment.
+            </p>
+            <p>
+              I’m pursuing an M.S. in Computer Science and Technology at Nanjing University,
+              advised by <a href="https://tyshiwo.github.io/">Assoc. Prof. Ying Tai</a>.
+              I hold a B.Eng. in Artificial Intelligence from Xiamen University.
+            </p>
+            <nav class="links" aria-label="Profile links">
+              <a href="https://scholar.google.com/citations?user=z4mwZLwAAAAJ&amp;hl=zh-CN">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9ZM6 11v6q6 5 12 0v-6m4-2v7"/></svg>Google Scholar</a>
+              <a href="https://github.com/Chenzzzzzz217">
+                <svg viewBox="0 0 24 24" aria-hidden="true" class="github"><path d="M12 .7a11.6 11.6 0 0 0-3.67 22.6c.58.11.79-.25.79-.56v-2.16c-3.22.7-3.9-1.37-3.9-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.11-.75.41-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.27.46-2.3 1.2-3.12-.12-.3-.52-1.48.12-3.08 0 0 .98-.31 3.19 1.19a11.14 11.14 0 0 1 5.8 0c2.22-1.5 3.19-1.19 3.19-1.19.64 1.6.24 2.78.12 3.08.75.82 1.2 1.85 1.2 3.12 0 4.45-2.71 5.43-5.29 5.72.42.36.79 1.07.79 2.15v3.18c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></svg>GitHub</a>
+              <a href="mailto:2536932712@qq.com">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></svg>Email</a>
+            </nav>
+          </div>
+          <figure class="portrait-card">
+            <img class="portrait" src="assets/photo.jpg?v=21ffda38a798" alt="Portrait of Zhizhou Chen" width="220" height="275" />
+            <figcaption>Zhizhou Chen &middot; <span lang="zh-CN">&#38472;&#33267;&#21608;</span><br>Nanjing University</figcaption>
+          </figure>
         </div>
-        <figure class="portrait-card">
-          <img class="portrait" src="assets/photo.jpg?v=21ffda38a798" alt="Portrait of Zhizhou Chen" width="220" height="275" />
-          <figcaption>Zhizhou Chen &middot; <span lang="zh-CN">&#38472;&#33267;&#21608;</span><br>Nanjing University</figcaption>
-        </figure>
-      </section>
-
-      <section class="section" id="research">
-        <h2>Research Interests</h2>
-        <p>
-          My research focuses on <strong>low-level vision and image restoration</strong>,
-          with an emphasis on recovering fine details while preserving image structure.
-          I am particularly interested in spatial-frequency representations for
-          ultra-high-definition image restoration and efficient super-resolution.
-        </p>
-        <p>
-          I also work on <strong>multimodal generative AI (AIGC)</strong>, spanning
-          data engineering, image and video generation and editing, and deployment
-          in real-world products. I am interested in connecting high-quality data
-          pipelines with controllable, efficient generative models, and translating
-          research advances into practical visual creation tools.
-        </p>
       </section>
 
       <section class="section" id="news" aria-labelledby="news-title">
-        <h2 id="news-title">News</h2>
+        <h2 id="news-title"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h4v4H7zm8 0h2m-2 4h2M7 16h10"/></svg>News</h2>
         <div class="news-list">
-          <div class="news-item"><time datetime="2026-10">Oct. 2026</time> <span>We released the <a href="https://arxiv.org/abs/2610.19882">BluePixel technical report</a> on native 4K agentic image editing.</span></div>
+          <div class="news-item">
+            <time datetime="2026-11">Nov. 2026</time>
+            <span>Our team won <strong class="award"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v5q0 7-5 7T7 8ZM7 5H3v2q0 5 5 5m9-7h4v2q0 5-5 5m-4 3v5m-4 1h8"/></svg>1st</strong> in the Industrial Digital Human track at the
+              <a href="https://cczx.wuhu.gov.cn/cxzx/cxyw/8968406.html" title="2026长三角（芜湖）算力算法创新应用大赛">2026 Yangtze River Delta Computing and Algorithm Innovation Challenge</a>.</span>
+          </div>
+          <div class="news-item"><time datetime="2026-10">Oct. 2026</time> <span>We released the <a href="https://arxiv.org/abs/2610.19882"><strong>BluePixel</strong></a> technical report on native 4K agentic image editing.</span></div>
           <div class="news-item"><time datetime="2026-08">Aug. 2026</time> <span>One paper was accepted to <strong>IEEE TIP 2026</strong>!</span></div>
           <div class="news-item"><time datetime="2026-05">May 2026</time> <span>One paper was accepted to <strong>IEEE TPAMI 2026</strong>!</span></div>
           <div class="news-item"><time datetime="2026-02">Feb. 2026</time> <span>One paper was accepted to <strong>CVPR 2026</strong>!</span></div>
@@ -81,10 +87,10 @@
       </section>
 
       <section class="section" id="open-source">
-        <h2>Projects</h2>
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7V5a2 2 0 0 1 2-2h5l3 3h8a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7Zm0 3h20"/></svg>Projects</h2>
         <article class="publication open-source-item">
           <a href="https://tech.vivo.com/BluePixel/" aria-label="BluePixel project page">
-            <img loading="lazy" decoding="async" class="publication-image" src="assets/BluePixel.png" alt="Native 4K image editing example from BluePixel" />
+            <img loading="lazy" decoding="async" class="publication-image" src="assets/BluePixel.png" width="1290" height="526" alt="Native 4K image editing example from BluePixel" />
           </a>
           <div class="publication-body">
             <h3 class="paper-title"><a href="https://tech.vivo.com/BluePixel/">BluePixel: Toward Native 4K Agentic Image Editing</a></h3>
@@ -99,13 +105,22 @@
           </div>
         </article>
         <article class="publication open-source-item">
-          <img loading="lazy" decoding="async" class="publication-image" src="assets/RAG-Diffusion.jpg" alt="RAG-Diffusion overview" />
+          <a href="https://github.com/NJU-PCALab/RAG-Diffusion" aria-label="RAG-Diffusion repository">
+            <img loading="lazy" decoding="async" class="publication-image" src="assets/RAG-Diffusion.jpg" width="3027" height="1710" alt="RAG-Diffusion overview" />
+          </a>
           <div class="publication-body">
-            <p class="paper-title">RAG-Diffusion</p>
+            <h3 class="paper-title">
+              <a href="https://github.com/NJU-PCALab/RAG-Diffusion">RAG-Diffusion: Region-Aware Text-to-Image Generation via Hard Binding and Soft Refinement</a>
+            </h3>
             <p class="venue">
-              Region-controllable and identity-consistent text-to-image generation.
+              I contributed to <strong>region-specific identity preservation</strong>, enabling users
+              to control which subject’s identity is preserved in each region of a generated image.
             </p>
-            <p class="repo-stars">623 GitHub stars</p>
+            <p class="repo-stars">
+              <a href="https://github.com/NJU-PCALab/RAG-Diffusion/stargazers">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.5 7 1-5 5 1 7-6-3.4L6 21.5l1-7-5-5 7-1Z"/></svg><span>GitHub stars</span>
+              </a>
+            </p>
             <p class="pub-links">
               <a href="https://github.com/NJU-PCALab/RAG-Diffusion">Code</a>
             </p>
@@ -114,7 +129,12 @@
       </section>
 
       <section class="section" id="publications">
-        <h2>Publications</h2>
+        <div class="section-head">
+          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Publications</h2>
+          <div class="filters" role="group" aria-label="Filter publications" hidden>
+            <button type="button" aria-pressed="true">All</button>
+          </div>
+        </div>
         <p class="pub-note">* Equal contribution. &#8224; Corresponding author.</p>
 
         <div class="publication-group">
@@ -206,7 +226,7 @@
       </section>
 
       <section class="section" id="internships">
-        <h2>Internship Experience</h2>
+        <h2><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V4q0-1 1-1h6q1 0 1 1v3M2 12q10 4 20 0m-10 0v3"/></svg>Internship Experience</h2>
 
         <article class="experience">
           <div class="company-logo">
@@ -241,6 +261,10 @@
 
 
     </main>
+    <dialog class="preview" aria-label="Publication figure">
+      <form method="dialog"><button aria-label="Close preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></form>
+      <img alt="" />
+    </dialog>
     <footer class="site-footer"><div class="footer-inner"><p>&copy; 2026 Zhizhou Chen</p><p>Layout inspired by <a href="https://chenzhaonju.github.io/">Chen Zhao</a>.</p></div></footer>
   </body>
 </html>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" fill="none">
+  <defs>
+    <linearGradient id="fade">
+      <stop stop-color="#669af1" stop-opacity="0"/>
+      <stop offset=".44" stop-color="#669af1" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#467eed"/>
+    </linearGradient>
+    <path id="curve" d="M0 340C244 490 371 290 538 219S758 248 980 30"/>
+    <g id="strip">
+      <use href="#curve"/>
+      <use href="#curve" transform="matrix(1 -.006 0 1 0 12)"/>
+      <use href="#curve" transform="matrix(1 -.012 0 1 0 24)"/>
+      <use href="#curve" transform="matrix(1 -.018 0 1 0 36)"/>
+    </g>
+  </defs>
+  <g stroke="url(#fade)" stroke-width="1">
+    <use href="#strip"/>
+    <use href="#strip" transform="matrix(1 -.024 0 1 0 48)"/>
+    <use href="#strip" transform="matrix(1 -.048 0 1 0 96)"/>
+    <use href="#strip" transform="matrix(1 -.072 0 1 0 144)"/>
+    <use href="#strip" transform="matrix(1 -.096 0 1 0 192)"/>
+    <use href="#strip" transform="matrix(1 -.120 0 1 0 240)"/>
+    <use href="#strip" transform="matrix(1 -.144 0 1 0 288)"/>
+    <use href="#strip" transform="matrix(1 -.168 0 1 0 336)"/>
+  </g>
+</svg>
